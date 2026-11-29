@@ -366,48 +366,11 @@
         text-align: center;
       }
 
-      /* ---------- External job links ---------- */
-      .external-wrap {
-        margin-top: 10px;
-        padding-top: 10px;
-        border-top: 1px dotted var(--card-border);
+      /* Job buttons inside store grids can carry long site names */
+      .store-links .btn:not(.btn-sales) {
+        font-size: 0.9rem;
+        line-height: 1.45;
       }
-      .external-label {
-        margin: 0 0 7px;
-        font-size: 0.72rem;
-        font-weight: 700;
-        letter-spacing: 0.12em;
-        color: var(--ink-soft);
-        text-align: center;
-      }
-      .external-links {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 6px;
-        justify-content: center;
-      }
-      .btn-ext {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 5px;
-        min-height: 36px;
-        padding: 6px 12px;
-        border-radius: 999px;
-        background: #f7f3e3;
-        color: var(--ink-soft);
-        border: 1px solid #d8cfae;
-        text-decoration: none;
-        font-weight: 500;
-        font-size: 0.82rem;
-        letter-spacing: 0.02em;
-        line-height: 1.3;
-        transition: background 0.15s ease;
-      }
-      .btn-ext:active { background: var(--cream-deep); }
-      .btn-ext .ic { width: 13px; height: 13px; opacity: 0.75; }
-      .btn-ext .ext-site { font-weight: 700; color: var(--ink); }
-      .btn-ext .arrow { font-size: 0.9rem; line-height: 1; opacity: 0.7; }
 
       /* ---------- SNS (Instagram) ---------- */
       .sns-wrap {
@@ -443,7 +406,7 @@
         .btn:hover, .kanto:hover, .btn-insta:hover { transform: translateY(-1px); }
       }
       @media (prefers-reduced-motion: reduce) {
-        .btn, .kanto, .btn-insta, .btn-ext { transition: none; }
+        .btn, .kanto, .btn-insta { transition: none; }
         .btn:hover, .kanto:hover, .btn-insta:hover { transform: none; }
       }
 
@@ -517,12 +480,6 @@
         padding: 10px 0 4px;
         border-top: 1px dotted var(--card-border);
       }
-      .group-common-label {
-        font-size: 0.78rem;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        color: var(--ink-soft);
-      }
 
       /* ---------- Footer ---------- */
       footer {
@@ -594,35 +551,25 @@
               <div class="store-group">
                 <p class="store-label">東京店</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/tokyo/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://kanto.qzin.jp/okutetsutokyo/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>バニラで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.girlsheaven-job.net/tokyo/ma-67/sa-91/okutetsu_t/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/tokyo/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/okutetsu_tokyo" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
-                <div class="external-wrap">
-                  <p class="external-label">外部求人サイト</p>
-                  <div class="external-links">
-                    <a class="btn-ext" href="https://kanto.qzin.jp/okutetsutokyo/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">バニラ</span> <span class="arrow" aria-hidden="true">›</span></a>
-                    <a class="btn-ext" href="https://www.girlsheaven-job.net/tokyo/ma-67/sa-91/okutetsu_t/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
-                  </div>
                 </div>
               </div>
               <div class="store-group">
                 <p class="store-label">神奈川店</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/kanagawa/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://kanto.qzin.jp/okutetkanagawa/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>バニラで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.girlsheaven-job.net/kanagawa/ma-166/sa-126/okusamatetudou69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/kanagawa/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/okutetsu_kanagawa" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
-                <div class="external-wrap">
-                  <p class="external-label">外部求人サイト</p>
-                  <div class="external-links">
-                    <a class="btn-ext" href="https://kanto.qzin.jp/okutetkanagawa/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">バニラ</span> <span class="arrow" aria-hidden="true">›</span></a>
-                    <a class="btn-ext" href="https://www.girlsheaven-job.net/kanagawa/ma-166/sa-126/okusamatetudou69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
-                  </div>
                 </div>
               </div>
               <div class="store-group">
                 <p class="store-label">埼玉</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/tokyo/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ（東京店） <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/tokyo/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る（東京店） <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/okutetsu_saitama" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
                 </div>
                 <p class="store-note">埼玉・千葉エリアの求人は東京店（五反田）が担当しています。面接も五反田の事務所です。応募・ご相談は東京店の求人ページからどうぞ</p>
@@ -630,7 +577,7 @@
               <div class="store-group">
                 <p class="store-label">千葉</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/tokyo/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ（東京店） <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/tokyo/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る（東京店） <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/okutetsu_chiba" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
                 </div>
                 <p class="store-note">埼玉・千葉エリアの求人は東京店（五反田）が担当しています。面接も五反田の事務所です。応募・ご相談は東京店の求人ページからどうぞ</p>
@@ -650,49 +597,39 @@
               <div class="store-group">
                 <p class="store-label">五反田</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://24flh72-jpg.github.io/seisen-recruit/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.girlsheaven-job.net/tokyo/ma-67/sa-91/seisen_tokyo/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.hata-j.net/2433/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>はたらく熟女ねっとで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://24flh72-jpg.github.io/seisen-recruit/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/seisen_tokyo" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
-                <div class="external-wrap">
-                  <p class="external-label">外部求人サイト</p>
-                  <div class="external-links">
-                    <a class="btn-ext" href="https://www.girlsheaven-job.net/tokyo/ma-67/sa-91/seisen_tokyo/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
-                    <a class="btn-ext" href="https://www.hata-j.net/2433/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">はたらく熟女ねっと</span> <span class="arrow" aria-hidden="true">›</span></a>
-                  </div>
                 </div>
               </div>
               <div class="store-group">
                 <p class="store-label">鶯谷</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://24flh72-jpg.github.io/seisen-uguisudani/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.girlsheaven-job.net/tokyo/ma-64/sa-107/seisen_uguisudani/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.hata-j.net/3620/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>はたらく熟女ねっとで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://24flh72-jpg.github.io/seisen-uguisudani/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/seisen_uguisudani" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
-                <div class="external-wrap">
-                  <p class="external-label">外部求人サイト</p>
-                  <div class="external-links">
-                    <a class="btn-ext" href="https://www.girlsheaven-job.net/tokyo/ma-64/sa-107/seisen_uguisudani/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
-                    <a class="btn-ext" href="https://www.hata-j.net/3620/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">はたらく熟女ねっと</span> <span class="arrow" aria-hidden="true">›</span></a>
-                  </div>
                 </div>
               </div>
               <div class="store-group">
                 <p class="store-label">池袋</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/tokyo/seisen_ikebukuro/news/7616#main_column" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/tokyo/seisen_ikebukuro/news/7616#main_column" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/seisen_ikebukuro" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
                 </div>
               </div>
               <div class="store-group">
                 <p class="store-label">大久保・新宿</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/tokyo/seisen_shinjuku/news/7839#main_column" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/tokyo/seisen_shinjuku/news/7839#main_column" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/seisen_shinjuku" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
                 </div>
               </div>
               <div class="store-group">
                 <p class="store-label">横浜</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSdpplBlwqhFftsWAEvCHoelwmpn9_ok8ck6Id66ugeiuTG3eg/viewform" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSdpplBlwqhFftsWAEvCHoelwmpn9_ok8ck6Id66ugeiuTG3eg/viewform" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/seisen_yokohama" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
                 </div>
               </div>
@@ -711,42 +648,27 @@
               <div class="store-group">
                 <p class="store-label">本店（鶯谷）</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/tokyo/second_partner/job" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.girlsheaven-job.net/tokyo/ma-64/sa-107/2nd-partner/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.hata-j.net/5797/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>はたらく熟女ねっとで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/tokyo/second_partner/job" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/second_partner" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
-                <div class="external-wrap">
-                  <p class="external-label">外部求人サイト</p>
-                  <div class="external-links">
-                    <a class="btn-ext" href="https://www.girlsheaven-job.net/tokyo/ma-64/sa-107/2nd-partner/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
-                    <a class="btn-ext" href="https://www.hata-j.net/5797/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">はたらく熟女ねっと</span> <span class="arrow" aria-hidden="true">›</span></a>
-                  </div>
                 </div>
               </div>
               <div class="store-group">
                 <p class="store-label">池袋</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/tokyo/second_partner_ikebukuro/job" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.girlsheaven-job.net/tokyo/ma-60/sa-66/2nd-partnerikb/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/tokyo/second_partner_ikebukuro/job" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/second_partner_ikebukuro" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
-                <div class="external-wrap">
-                  <p class="external-label">外部求人サイト</p>
-                  <div class="external-links">
-                    <a class="btn-ext" href="https://www.girlsheaven-job.net/tokyo/ma-60/sa-66/2nd-partnerikb/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
-                  </div>
                 </div>
               </div>
               <div class="store-group">
                 <p class="store-label">新横浜</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/tokyo/second_partner_shinyokohama/job" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://kanto.qzin.jp/f45haL2L/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>バニラで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.girlsheaven-job.net/kanagawa/ma-166/sa-134/second_partner_sy/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/tokyo/second_partner_shinyokohama/job" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tokyo/second_partner_shinyokohama" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
-                <div class="external-wrap">
-                  <p class="external-label">外部求人サイト</p>
-                  <div class="external-links">
-                    <a class="btn-ext" href="https://kanto.qzin.jp/f45haL2L/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">バニラ</span> <span class="arrow" aria-hidden="true">›</span></a>
-                    <a class="btn-ext" href="https://www.girlsheaven-job.net/kanagawa/ma-166/sa-134/second_partner_sy/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
-                  </div>
                 </div>
               </div>
               <div class="sns-wrap">
@@ -765,14 +687,9 @@
             <p class="card-desc">「kuricari（クリカリ）」の求人ページと営業ページです。お店の雰囲気は営業ページでご確認ください。</p>
             <div class="card-actions">
               <div class="store-links">
-                <a class="btn btn-sm" href="https://kuricari.com/job" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                <a class="btn btn-sm" href="https://q-pri.com/shop_detail/7953" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>Qプリで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                <a class="btn btn-sm" href="https://kuricari.com/job" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                 <a class="btn btn-sm btn-sales" href="https://kuricari.com/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-              </div>
-              <div class="external-wrap">
-                <p class="external-label">外部求人サイト</p>
-                <div class="external-links">
-                  <a class="btn-ext" href="https://q-pri.com/shop_detail/7953" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">Qプリ</span> <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
               </div>
             </div>
           </div>
@@ -787,14 +704,9 @@
             <p class="card-desc">「ぽっちゃりパンダ」の求人ページと営業ページです。お店の雰囲気は営業ページでご確認ください。</p>
             <div class="card-actions">
               <div class="store-links">
-                <a class="btn btn-sm" href="https://pp-panda.jp/recruitment" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                <a class="btn btn-sm" href="https://kanto.qzin.jp/pandagotanda/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>バニラで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                <a class="btn btn-sm" href="https://pp-panda.jp/recruitment" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                 <a class="btn btn-sm btn-sales" href="https://pp-panda.jp/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-              </div>
-              <div class="external-wrap">
-                <p class="external-label">外部求人サイト</p>
-                <div class="external-links">
-                  <a class="btn-ext" href="https://kanto.qzin.jp/pandagotanda/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">バニラ</span> <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
               </div>
             </div>
           </div>
@@ -815,30 +727,20 @@
               <div class="store-group">
                 <p class="store-label">仙台</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/tohoku/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.girlsheaven-job.net/miyagi/ma-120/sa-39/okutetsu-sendai/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://hokkaido-tohoku.qzin.jp/okutetusendai/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>バニラで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://cocoa-job.jp/6/shop/28602/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ココアで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.fuzoku-job109.com/tohoku/shop/5303" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>はじ風で求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/tohoku/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/tohoku/okutetsu_sendai" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
-                <div class="external-wrap">
-                  <p class="external-label">外部求人サイト</p>
-                  <div class="external-links">
-                    <a class="btn-ext" href="https://www.girlsheaven-job.net/miyagi/ma-120/sa-39/okutetsu-sendai/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
-                    <a class="btn-ext" href="https://hokkaido-tohoku.qzin.jp/okutetusendai/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">バニラ</span> <span class="arrow" aria-hidden="true">›</span></a>
-                    <a class="btn-ext" href="https://cocoa-job.jp/6/shop/28602/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ココア</span> <span class="arrow" aria-hidden="true">›</span></a>
-                    <a class="btn-ext" href="https://www.fuzoku-job109.com/tohoku/shop/5303" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">はじ風</span> <span class="arrow" aria-hidden="true">›</span></a>
-                  </div>
                 </div>
               </div>
               <div class="store-group">
                 <p class="store-label">熊本</p>
                 <div class="store-links">
-                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/kumamoto/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://www.girlsheaven-job.net/kumamoto/ma-195/sa-324/kumamoto_okutetsu69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
+                  <a class="btn btn-sm" href="https://dh2020.jp/okutetsu_job/kumamoto/index.html" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
                   <a class="btn btn-sm btn-sales" href="https://dh2020.jp/kyushu/okutetsu_kumamoto" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-                </div>
-                <div class="external-wrap">
-                  <p class="external-label">外部求人サイト</p>
-                  <div class="external-links">
-                    <a class="btn-ext" href="https://www.girlsheaven-job.net/kumamoto/ma-195/sa-324/kumamoto_okutetsu69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
-                  </div>
                 </div>
               </div>
             </div>
@@ -874,15 +776,15 @@
           <div class="group-store">
             <p class="group-store-name">オクテツ札幌</p>
             <div class="group-store-links">
+              <a class="btn group-btn" href="https://docs.google.com/forms/d/1kfwkJzrv567cUl6QiGdCyMNNUoPnbeR4YgoJrlRzGLA/viewform" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
               <a class="btn group-btn btn-sales" href="https://dh2020.jp/hokkaido/okutetsu_sapporo" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-              <a class="btn group-btn" href="https://docs.google.com/forms/d/1kfwkJzrv567cUl6QiGdCyMNNUoPnbeR4YgoJrlRzGLA/viewform" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
             </div>
           </div>
           <div class="group-store">
             <p class="group-store-name">性腺熟女 札幌</p>
             <div class="group-store-links">
+              <a class="btn group-btn" href="https://dh2020.jp/hokkaido/seisen_sapporo/news/8685#main_column" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>公式サイトで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
               <a class="btn group-btn btn-sales" href="https://dh2020.jp/hokkaido/seisen_sapporo" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-              <a class="btn group-btn" href="https://dh2020.jp/hokkaido/seisen_sapporo/news/8685#main_column" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>求人ページ <span class="arrow" aria-hidden="true">›</span></a>
             </div>
           </div>
         </div>
@@ -892,29 +794,29 @@
           <div class="group-store">
             <p class="group-store-name">オクテツ東海</p>
             <div class="group-store-links">
+              <a class="btn group-btn" href="https://www.girlsheaven-job.net/aichi/ma-22/sa-167/ot69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
               <a class="btn group-btn btn-sales" href="https://dh2020.jp/tokai/okutetsu_tokai" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-              <a class="btn-ext" href="https://www.girlsheaven-job.net/aichi/ma-22/sa-167/ot69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
             </div>
           </div>
           <div class="group-store">
             <p class="group-store-name">オクテツ豊橋</p>
             <div class="group-store-links">
+              <a class="btn group-btn" href="https://tokai.qzin.jp/D6sVXPC8/?v=official" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>バニラで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
               <a class="btn group-btn btn-sales" href="https://dh2020.jp/tokai/okutetsu_toyohashi" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-              <a class="btn-ext" href="https://tokai.qzin.jp/D6sVXPC8/?v=official" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">バニラ</span> <span class="arrow" aria-hidden="true">›</span></a>
             </div>
           </div>
           <div class="group-store">
             <p class="group-store-name">オクテツ三重</p>
             <div class="group-store-links">
+              <a class="btn group-btn" href="https://www.girlsheaven-job.net/aichi/ma-22/sa-167/ot69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
               <a class="btn group-btn btn-sales" href="https://dh2020.jp/tokai/okutetsu_mie" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-              <a class="btn-ext" href="https://www.girlsheaven-job.net/aichi/ma-22/sa-167/ot69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
             </div>
           </div>
           <div class="group-store">
             <p class="group-store-name">オクテツ岐阜</p>
             <div class="group-store-links">
+              <a class="btn group-btn" href="https://www.girlsheaven-job.net/aichi/ma-22/sa-167/ot69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る <span class="arrow" aria-hidden="true">›</span></a>
               <a class="btn group-btn btn-sales" href="https://dh2020.jp/tokai/okutetsu_gifu" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.6 4h12.8L20 9.5"></path><path d="M4 9.5a2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.2 0 2.7 2.7 0 0 0 5.4 0"></path><path d="M5.5 12.2V20h13v-7.8"></path><path d="M9.8 20v-4.4h4.4V20"></path></svg>営業ページ <span class="arrow" aria-hidden="true">›</span></a>
-              <a class="btn-ext" href="https://www.girlsheaven-job.net/aichi/ma-22/sa-167/ot69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
             </div>
           </div>
           <div class="group-store">
@@ -976,8 +878,7 @@
             </div>
           </div>
           <div class="group-common">
-            <span class="group-common-label">外部求人サイト（関西 全店共通）</span>
-            <a class="btn-ext" href="https://www.girlsheaven-job.net/osaka/ma-49/sa-469/okusamatetsudo-69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
+            <a class="btn group-btn" href="https://www.girlsheaven-job.net/osaka/ma-49/sa-469/okusamatetsudo-69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る（関西エリア全店共通） <span class="arrow" aria-hidden="true">›</span></a>
           </div>
         </div>
 
@@ -1008,8 +909,7 @@
             </div>
           </div>
           <div class="group-common">
-            <span class="group-common-label">外部求人サイト（福岡・小倉下関・久留米 共通）</span>
-            <a class="btn-ext" href="https://www.girlsheaven-job.net/fukuoka/ma-83/sa-28/d_okutetsu69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 13.5V19a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 19V7A1.5 1.5 0 0 1 5.5 5.5H11"></path></svg>外部求人 <span class="ext-site">ガールズヘブン</span> <span class="arrow" aria-hidden="true">›</span></a>
+            <a class="btn group-btn" href="https://www.girlsheaven-job.net/fukuoka/ma-83/sa-28/d_okutetsu69/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="13" rx="2.5"></rect><path d="M8.5 7V5.8A2.3 2.3 0 0 1 10.8 3.5h2.4a2.3 2.3 0 0 1 2.3 2.3V7"></path><path d="M2.5 12.5h19"></path></svg>ガールズヘブンで求人を見る（九州エリア全店共通） <span class="arrow" aria-hidden="true">›</span></a>
           </div>
         </div>
       </div>
